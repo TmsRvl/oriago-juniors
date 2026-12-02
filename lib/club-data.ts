@@ -201,7 +201,8 @@ export const roster: Record<Role, PlayerData[]> = {
     { name: 'Niccolò Zennaro', avatar: '/images/players/niccolo-zennaro.webp' },
     { name: 'Samuele Pilla', avatar: '/images/players/samuele-pilla.webp' },
     { name: 'Filippo Favaretto', avatar: '/images/players/filippo-favaretto.webp' },
-    { name: 'Simone Puccini', avatar: '/images/players/simone-puccini.webp'}, 
+    { name: 'Simone Puccini', avatar: '/images/players/simone-puccini.webp'},
+    { name: 'Matia Bahlke', avatar: '/images/players/mattia-bahlke.webp'},  
     { name: 'Filippo Ruocco', avatar: '/images/players/filippo-ruocco.webp' },
   ],
   Attaccante: [
