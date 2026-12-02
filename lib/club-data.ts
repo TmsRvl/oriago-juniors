@@ -189,30 +189,31 @@ export const roster: Record<Role, PlayerData[]> = {
     { name: 'Luca Gianni', avatar: '/images/players/luca-gianni.webp' },
     { name: 'Thomas Bianco', avatar: '/images/players/thomas-bianco.webp' },
     { name: 'Alberto Masi', avatar: '/images/players/alberto-masi.webp' },
-    { name: 'Nicolò Damasio', avatar: '/images/players/nicolo-damasio.webp' },
+    { name: 'Alessandro Schiavonato', avatar: '/images/players/alessandro-schiavonato.webp' },
+    // { name: 'Nicolò Damasio', avatar: '/images/players/nicolo-damasio.webp' },
     { name: 'Giacomo Fracasso', avatar: '/images/players/giacomo-fracasso.webp' },
     { name: 'Giacomo Santuri', avatar: '/images/players/giacomo-santuri.webp' },
   ],
   Centrocampista: [
+    { name: 'Lorenzo Botter', avatar: '/images/players/lorenzo-botter.webp' },
     { name: 'Matteo De Filippo', avatar: '/images/players/matteo-de-filippo.webp' },
     { name: 'Riccardo Lanza', avatar: '/images/players/riccardo-lanza.webp' },
-    { name: 'Lorenzo Botter', avatar: '/images/players/lorenzo-botter.webp' },
-    { name: 'Cristian Marinò', avatar: '/images/players/cristian-marino.webp' },
-    { name: 'Samuele Pilla', avatar: '/images/players/samuele-pilla.webp' },
-    { name: 'Alessandro Schiavonato', avatar: '/images/players/alessandro-schiavonato.webp' },
     { name: 'Niccolò Zennaro', avatar: '/images/players/niccolo-zennaro.webp' },
+    { name: 'Samuele Pilla', avatar: '/images/players/samuele-pilla.webp' },
     { name: 'Filippo Favaretto', avatar: '/images/players/filippo-favaretto.webp' },
+    { name: 'Simone Puccini', avatar: '/images/players/simone-puccini.webp'}, 
+    { name: 'Filippo Ruocco', avatar: '/images/players/filippo-ruocco.webp' },
   ],
   Attaccante: [
+    { name: 'Cristian Marinò', avatar: '/images/players/cristian-marino.webp' },
     { name: 'Thomas Curti', avatar: '/images/players/thomas-curti.webp' },
     { name: 'Elia Quartiero', avatar: '/images/players/elia-quartiero.webp' },
-    { name: 'Filippo Ruocco', avatar: '/images/players/filippo-ruocco.webp' },
     { name: 'Matteo Scarpa', avatar: '/images/players/matteo-scarpa.webp' },
-    { name: 'Riccardo Tronconi', avatar: '/images/players/riccardo-tronconi.webp' },
     { name: 'Pietro Santini', avatar: '/images/players/pietro-santini.webp' },
     { name: 'Marco Pellizzaro', avatar: '/images/players/marco-pellizzaro.webp' },
     { name: 'Daniel Cerchiaro', avatar: '/images/players/daniel-cerchiaro.webp' },
     { name: 'Cosimo Di Martino', avatar: '/images/players/cosimo-di-martino.webp' },
+    // { name: 'Riccardo Tronconi', avatar: '/images/players/riccardo-tronconi.webp' },
   ],
 }
 
@@ -221,7 +222,6 @@ export const players = Object.entries(roster).flatMap(([role, list]) =>
 )
 
 export const coaches = [
-  {name: 'Simone Puccini', avatar: '/images/players/simone-puccini.webp'}, 
   {name: 'Luca  Ghezzo', avatar: '/images/players/luca-ghezzo.webp'}]
 
 export const roleFilters = [
